@@ -1,0 +1,9 @@
+/* Primary Font  */
+.baseFont{
+  font-family: "Inter", sans-serif;
+} 
+
+.active{
+	background-color: #15803D;
+	color: white;
+}
